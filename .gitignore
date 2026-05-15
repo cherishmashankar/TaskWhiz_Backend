@@ -1,0 +1,17 @@
+# Models
+model/
+*.gguf
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
